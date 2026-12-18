@@ -1,0 +1,58 @@
+/* Copyright 2026 Tucano contributors. */
+:root {
+  color-scheme: dark;
+  --bg: #15191a;
+  --card: #1f2526;
+  --text: #eef2f1;
+  --muted: #9aa7a4;
+  --green: #1f8a70;
+  --green-hover: #24a183;
+  --line: #2f3739;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+}
+.card {
+  width: 100%;
+  max-width: 400px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 32px 28px;
+  text-align: center;
+}
+.logo { border-radius: 16px; }
+.eyebrow { color: var(--muted); margin: 16px 0 4px; font-size: 14px; }
+h1 { margin: 0; font-size: 26px; overflow-wrap: anywhere; }
+.address { color: var(--muted); font-size: 13px; margin: 4px 0 0; overflow-wrap: anywhere; }
+.note { color: var(--muted); font-size: 12px; margin: 12px 0 20px; }
+.button {
+  display: block;
+  padding: 12px 16px;
+  margin: 8px 0;
+  border-radius: 10px;
+  background: var(--line);
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+.button:hover { background: #3a4446; }
+.button.primary { background: var(--green); }
+.button.primary:hover { background: var(--green-hover); }
+.button.recommended { outline: 2px solid var(--green); }
+.hint { color: var(--muted); font-size: 13px; margin: 4px 0 12px; }
+.divider { display: flex; align-items: center; gap: 12px; color: var(--muted); font-size: 13px; margin: 20px 0 8px; }
+.divider::before, .divider::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
+.small { display: inline-block; margin-top: 12px; color: var(--muted); font-size: 13px; }
+.error { color: #ff8a80; }
+footer { color: var(--muted); font-size: 12px; margin-top: 16px; text-align: center; max-width: 400px; }

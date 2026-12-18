@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f8a70"/><stop offset="1" stop-color="#0f5c4b"/>
+    </linearGradient>
+    <linearGradient id="beak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd23f"/><stop offset=".6" stop-color="#ff9f1c"/><stop offset="1" stop-color="#e4572e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- body -->
+  <path d="M150 470 C120 380 120 250 190 190 C240 150 300 165 320 215 C345 280 330 390 300 470 Z" fill="#141414"/>
+  <!-- white bib -->
+  <path d="M215 200 C255 185 300 200 312 240 C318 268 300 300 262 310 C230 318 200 300 192 270 C185 240 195 210 215 200 Z" fill="#fbfbf7"/>
+  <!-- beak -->
+  <path d="M290 170 C350 150 430 165 470 215 C478 226 470 236 458 232 C410 222 360 232 312 262 C300 240 290 205 290 170 Z" fill="url(#beak)"/>
+  <path d="M312 262 C360 240 420 236 458 232 C440 248 390 262 330 280 Z" fill="#c43c1e" opacity=".55"/>
+  <!-- eye -->
+  <circle cx="268" cy="196" r="26" fill="#4cc9f0"/>
+  <circle cx="272" cy="196" r="12" fill="#141414"/>
+  <circle cx="276" cy="191" r="4" fill="#fff"/>
+</svg>

@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- Copyright 2026 Tucano contributors. The page Tucano invite links open. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Only this page's own files; nothing from other sites, no forms, no frames -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tucano invite</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="invite.css">
+  <script src="invite.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="logo.svg" alt="" width="72" height="72">
+    <p class="eyebrow" id="eyebrow">You're invited to join</p>
+    <h1 id="name">Tucano</h1>
+    <p class="address" id="address"></p>
+    <p class="note" id="note"></p>
+
+    <div id="actions" hidden>
+      <a class="button primary" id="open" href="#">Open in Tucano</a>
+      <p class="hint" id="open-hint"></p>
+      <div class="divider"><span id="no-app">Don't have Tucano?</span></div>
+      <a class="button" id="download-windows" href="https://github.com/wanto-h/tucano-releases/releases/download/windows-latest/Tucano-Setup.exe">Download for Windows</a>
+      <a class="button" id="download-linux" href="https://github.com/wanto-h/tucano-releases/releases/latest">Download for Linux</a>
+      <p class="hint" id="after-install"></p>
+      <a class="small" id="other-app" href="#" rel="noopener noreferrer">Use another Matrix app</a>
+    </div>
+
+    <p class="error" id="broken" hidden></p>
+  </main>
+  <footer id="footer"></footer>
+</body>
+</html>
